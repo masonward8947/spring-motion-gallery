@@ -1,0 +1,56 @@
+[
+  {
+    "id": "tide",
+    "title": "潮汐光谱",
+    "en": "Tidal Spectrum",
+    "category": "光线",
+    "description": "光穿过水面，在浅滩上留下层层叠叠的颜色。潮水每退一次，岸边的纹理就会重新排列。",
+    "color": "#8d3f35",
+    "image": "assets/tide.svg"
+  },
+  {
+    "id": "forest",
+    "title": "苔原回声",
+    "en": "Moss Echo",
+    "category": "自然",
+    "description": "清晨的雾停留在山谷之间，苔藓沿着石面缓慢生长。这里记录一段只属于森林的安静时间。",
+    "color": "#244e43",
+    "image": "assets/forest.svg"
+  },
+  {
+    "id": "orbit",
+    "title": "月面轨道",
+    "en": "Lunar Orbit",
+    "category": "几何",
+    "description": "虚构的天文台把月亮的轨迹画成同心圆。每一次观测，都会给这幅图案增加一道弧线。",
+    "color": "#3d386e",
+    "image": "assets/orbit.svg"
+  },
+  {
+    "id": "dune",
+    "title": "沙丘余温",
+    "en": "Warm Dunes",
+    "category": "自然",
+    "description": "太阳落下后，沙丘仍保留着白天的温度。风从远处吹来，把细沙推成连续起伏的曲线。",
+    "color": "#95632f",
+    "image": "assets/dune.svg"
+  },
+  {
+    "id": "blue",
+    "title": "深海信标",
+    "en": "Deep Beacon",
+    "category": "光线",
+    "description": "在光线难以抵达的深海，一束虚构的信号穿过水层。它随着水流摆动，像缓慢呼吸的蓝色圆盘。",
+    "color": "#204c70",
+    "image": "assets/blue.svg"
+  },
+  {
+    "id": "bloom",
+    "title": "午夜花期",
+    "en": "Midnight Bloom",
+    "category": "几何",
+    "description": "夜色中的花朵沿着不同的半径展开。中心的圆形与外围的花瓣保持平衡，构成一幅对称的图案。",
+    "color": "#733a59",
+    "image": "assets/bloom.svg"
+  }
+]

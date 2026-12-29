@@ -1,0 +1,41 @@
+{
+  "main": {
+    "mass": 1,
+    "stiffness": 180,
+    "damping": 22
+  },
+  "content": {
+    "mass": 1,
+    "stiffness": 220,
+    "damping": 29
+  },
+  "contentDelayMs": [
+    80,
+    140,
+    200,
+    260
+  ],
+  "contentOffsetPx": 18,
+  "stagger": {
+    "settleThreshold": 0.001,
+    "velocityThreshold": 0.01
+  },
+  "drag": {
+    "startPx": 6,
+    "distancePx": 110,
+    "velocityPxPerSecond": 650,
+    "distanceRangePx": 360
+  },
+  "speeds": [
+    0.25,
+    0.5,
+    1
+  ],
+  "layout": {
+    "desktopBreakpoint": 720,
+    "background": "#f5f1e8",
+    "ink": "#24251f",
+    "cardRadius": 22,
+    "detailRadius": 28
+  }
+}
