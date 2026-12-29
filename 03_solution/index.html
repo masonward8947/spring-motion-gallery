@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光之标本馆 · 动效复刻</title>
+<link rel="icon" href="assets/orbit.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div id="page">
+<header class="top"><a class="brand" href="./"><span class="logo" aria-hidden="true">✳</span> LUMINA</a><span class="edition">虚构展览 / 第 01 期</span></header>
+<main>
+<section class="intro">
+<div><p class="eyebrow">色彩、形状与运动</p><h1>让一幅画，<br><em>慢慢展开。</em></h1></div>
+<p class="lede">收集六种关于自然与几何的想象。<br>选择一张卡片，进入画面的细节。</p>
+</section>
+<section class="controls" aria-label="浏览与动效设置">
+<div class="filters" role="group" aria-label="筛选作品">
+<button type="button" data-filter="全部" aria-pressed="true">全部</button>
+<button type="button" data-filter="光线" aria-pressed="false">光线</button>
+<button type="button" data-filter="自然" aria-pressed="false">自然</button>
+<button type="button" data-filter="几何" aria-pressed="false">几何</button>
+</div>
+<div class="settings">
+<label>速度 <select id="speed"><option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option></select></label>
+<label class="check"><input type="checkbox" id="reduced"> 减少动态效果</label>
+</div>
+</section>
+<section id="grid" class="grid" aria-label="展览作品"></section>
+<footer><span>光之标本馆</span><span>点击或按 Enter 打开 · 向下拖动详情或按 Esc 返回</span></footer>
+</main>
+</div>
+<div id="layer" hidden>
+<div id="backdrop"></div>
+<section id="dialog" role="dialog" aria-modal="true" aria-labelledby="detail-title" tabindex="-1">
+<div id="surface" aria-hidden="true"></div>
+<div id="shared-art" aria-hidden="true"><img id="art-image" alt="" draggable="false"></div>
+<div id="art-slot" aria-hidden="true"></div>
+<div class="detail">
+<div class="handle" aria-hidden="true"></div>
+<button id="close" type="button" aria-label="关闭详情">关闭 <span aria-hidden="true">×</span></button>
+<p id="detail-meta" class="reveal meta"></p>
+<h2 id="detail-title" class="reveal"></h2>
+<p id="detail-en" class="reveal english"></p>
+<p id="detail-desc" class="reveal description"></p>
+<p class="hint">向下拖动此处返回展览</p>
+</div>
+</section>
+</div>
+<noscript>请启用 JavaScript 以打开展览。</noscript>
+</body>
+</html>
